@@ -10,12 +10,13 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**16 записей · 2 категорий.**
+**24 записей · 3 категорий.**
 
 ## Содержание
 
 - [CRDT-библиотеки](#crdt-libraries) (8)
 - [Движки синхронизации БД](#sync-engines) (8)
+- [Full-stack фреймворки](#full-stack-frameworks) (8)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -59,6 +60,21 @@
 | [RxDB](https://github.com/pubkey/rxdb) | Реактивная клиентская БД с настраиваемой push/pull-репликацией. | optional | Свой сервер / плагины | Apache-2.0 (core) | active |
 | [Triplit](https://github.com/aspen-cloud/triplit) | Общая база для сервера и клиента с подписками и слиянием полей. | yes | WebSocket, клиент/сервер | AGPL-3.0 | active |
 | [Zero](https://github.com/rocicorp/mono) | Реактивные запросы и серверное согласование; после отключения только чтение. | no | Серверное согласование | Apache-2.0 (repo) | active |
+
+<a id="full-stack-frameworks"></a>
+
+## Full-stack фреймворки
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [DXOS](https://github.com/dxos/dxos) | SDK децентрализованных приложений с графовым хранилищем ECHO и совместной работой. | yes | P2P / WebRTC | FSL-1.1-Apache-2.0 | active |
+| [Evolu](https://github.com/evoluhq/evolu) | Слой данных на SQLite с шифрованной репликацией изменений и собственными ретрансляторами. | yes | Шифрованные ретрансляторы | MIT | active |
+| [GUN](https://github.com/amark/gun) | Децентрализованный граф данных с офлайн-хранением и модулями идентификации и безопасности. | yes | P2P / узлы-ретрансляторы | Zlib OR MIT OR Apache-2.0 | active |
+| [Instant](https://github.com/instantdb/instant) | Реляционные запросы, офлайн-кэширование, оптимистичные изменения, авторизация и presence. | unknown | Клиент/сервер | Apache-2.0 | active |
+| [Jazz](https://github.com/garden-co/jazz) | Реляционный слой данных с подключаемым офлайн-клиентом и декларативными правами (2.0 beta). | unknown | Серверное согласование | MIT | beta |
+| [LiveStore](https://github.com/livestorejs/livestore) | Реактивное состояние SQLite на основе синхронизируемого журнала событий. | no | Журнал событий / провайдер | Apache-2.0 | beta |
+| [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub. | yes | P2P / брокеры | MIT OR Apache-2.0 | beta |
+| [Verdant](https://github.com/a-type/verdant) | Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence. | yes | HTTP / WebSocket | MIT | beta |
 
 ## Участие
 

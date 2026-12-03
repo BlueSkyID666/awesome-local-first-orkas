@@ -10,12 +10,13 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**16 entries · 2 categories.**
+**24 entries · 3 categories.**
 
 ## Contents
 
 - [CRDT libraries](#crdt-libraries) (8)
 - [Sync engines (DB-level)](#sync-engines) (8)
+- [Full-stack frameworks](#full-stack-frameworks) (8)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -59,6 +60,21 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [RxDB](https://github.com/pubkey/rxdb) | Reactive client database with adaptable push/pull replication. | optional | Custom backend / plugins | Apache-2.0 (core) | active |
 | [Triplit](https://github.com/aspen-cloud/triplit) | Full-stack database with subscriptions and field-level merging. | yes | WebSocket client/server | AGPL-3.0 | active |
 | [Zero](https://github.com/rocicorp/mono) | Reactive queries and server reconciliation; offline reads only after disconnect. | no | Server reconciliation | Apache-2.0 (repo) | active |
+
+<a id="full-stack-frameworks"></a>
+
+## Full-stack frameworks
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [DXOS](https://github.com/dxos/dxos) | Decentralized app SDK with ECHO graph storage and collaboration. | yes | P2P / WebRTC | FSL-1.1-Apache-2.0 | active |
+| [Evolu](https://github.com/evoluhq/evolu) | SQLite data layer with encrypted change replication and self-hostable relays. | yes | Encrypted relays | MIT | active |
+| [GUN](https://github.com/amark/gun) | Decentralized graph data with offline persistence and modular identity/security tools. | yes | P2P / relay peers | Zlib OR MIT OR Apache-2.0 | active |
+| [Instant](https://github.com/instantdb/instant) | Relational queries, offline caching, optimistic mutations, auth and presence. | unknown | Client/server | Apache-2.0 | active |
+| [Jazz](https://github.com/garden-co/jazz) | Relational data layer with an opt-in offline client and declarative permissions (2.0 beta). | unknown | Server reconciliation | MIT | beta |
+| [LiveStore](https://github.com/livestorejs/livestore) | Reactive SQLite state built from a synchronized event log. | no | Event log / provider | Apache-2.0 | beta |
+| [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror. | yes | P2P / brokers | MIT OR Apache-2.0 | beta |
+| [Verdant](https://github.com/a-type/verdant) | IndexedDB-backed, typed documents with an optional sync server and presence. | yes | HTTP / WebSocket | MIT | beta |
 
 ## Contributing
 

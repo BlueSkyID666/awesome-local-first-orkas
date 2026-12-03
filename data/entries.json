@@ -9,6 +9,11 @@
       "id": "sync-engines",
       "en": "Sync engines (DB-level)",
       "ru": "Движки синхронизации БД"
+    },
+    {
+      "id": "full-stack-frameworks",
+      "en": "Full-stack frameworks",
+      "ru": "Full-stack фреймворки"
     }
   ],
   "entries": [
@@ -411,6 +416,206 @@
         "pushed_at": "2026-12-03T15:41:03+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/garden-co/jazz",
+      "repo": "garden-co/jazz",
+      "description": {
+        "en": "Relational data layer with an opt-in offline client and declarative permissions (2.0 beta).",
+        "ru": "Реляционный слой данных с подключаемым офлайн-клиентом и декларативными правами (2.0 beta)."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Server reconciliation",
+        "ru": "Серверное согласование"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://jazz.tools/docs/recipes/local-first/how-sync-works",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T16:12:46+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "evolu",
+      "name": "Evolu",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/evoluhq/evolu",
+      "repo": "evoluhq/evolu",
+      "description": {
+        "en": "SQLite data layer with encrypted change replication and self-hostable relays.",
+        "ru": "Слой данных на SQLite с шифрованной репликацией изменений и собственными ретрансляторами."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Encrypted relays",
+        "ru": "Шифрованные ретрансляторы"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.evolu.dev/docs/api-reference/common/local-first/Protocol",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T05:25:17+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "dxos",
+      "name": "DXOS",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/dxos/dxos",
+      "repo": "dxos/dxos",
+      "description": {
+        "en": "Decentralized app SDK with ECHO graph storage and collaboration.",
+        "ru": "SDK децентрализованных приложений с графовым хранилищем ECHO и совместной работой."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / WebRTC",
+        "ru": "P2P / WebRTC"
+      },
+      "license": "FSL-1.1-Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://dxos.org/docs/echo/introduction/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T16:34:21+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "verdant",
+      "name": "Verdant",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/a-type/verdant",
+      "repo": "a-type/verdant",
+      "description": {
+        "en": "IndexedDB-backed, typed documents with an optional sync server and presence.",
+        "ru": "Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "HTTP / WebSocket",
+        "ru": "HTTP / WebSocket"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://verdant.dev/docs/local-storage/entities",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-11T04:27:10+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "livestore",
+      "name": "LiveStore",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/livestorejs/livestore",
+      "repo": "livestorejs/livestore",
+      "description": {
+        "en": "Reactive SQLite state built from a synchronized event log.",
+        "ru": "Реактивное состояние SQLite на основе синхронизируемого журнала событий."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Event log / provider",
+        "ru": "Журнал событий / провайдер"
+      },
+      "license": "Apache-2.0",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/livestorejs/livestore",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-25T12:18:26+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "instantdb",
+      "name": "Instant",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/instantdb/instant",
+      "repo": "instantdb/instant",
+      "description": {
+        "en": "Relational queries, offline caching, optimistic mutations, auth and presence.",
+        "ru": "Реляционные запросы, офлайн-кэширование, оптимистичные изменения, авторизация и presence."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Client/server",
+        "ru": "Клиент/сервер"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/instantdb/instant",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-05T06:28:59+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "nextgraph",
+      "name": "NextGraph",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/nextgraph-org/nextgraph-rs",
+      "repo": "nextgraph-org/nextgraph-rs",
+      "description": {
+        "en": "Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror.",
+        "ru": "Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / brokers",
+        "ru": "P2P / брокеры"
+      },
+      "license": "MIT OR Apache-2.0",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/nextgraph-org/nextgraph-rs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-20T04:25:55+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "gun",
+      "name": "GUN",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/amark/gun",
+      "repo": "amark/gun",
+      "description": {
+        "en": "Decentralized graph data with offline persistence and modular identity/security tools.",
+        "ru": "Децентрализованный граф данных с офлайн-хранением и модулями идентификации и безопасности."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / relay peers",
+        "ru": "P2P / узлы-ретрансляторы"
+      },
+      "license": "Zlib OR MIT OR Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/amark/gun",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-21T20:38:07+00:00"
+      },
+      "link_state": "unchecked"
     }
   ]
 }
