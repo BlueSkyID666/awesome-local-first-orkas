@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 6 * * 1'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/link-check.yml'
+      - 'scripts/check_links.py'
 
 permissions:
   contents: write
