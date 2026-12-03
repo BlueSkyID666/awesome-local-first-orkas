@@ -4,6 +4,11 @@
       "id": "crdt-libraries",
       "en": "CRDT libraries",
       "ru": "CRDT-библиотеки"
+    },
+    {
+      "id": "sync-engines",
+      "en": "Sync engines (DB-level)",
+      "ru": "Движки синхронизации БД"
     }
   ],
   "entries": [
@@ -204,6 +209,206 @@
       "github": {
         "archived": false,
         "pushed_at": "2025-03-25T14:49:38+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "electric",
+      "name": "Electric",
+      "category": "sync-engines",
+      "url": "https://github.com/neondatabase/electric",
+      "repo": "neondatabase/electric",
+      "description": {
+        "en": "Streams subsets of Postgres data into clients; read-path only.",
+        "ru": "Передаёт подмножества данных Postgres клиентам; только чтение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server → client (HTTP)",
+        "ru": "Сервер → клиент (HTTP)"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://electric.ax/docs/sync/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T03:09:25+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "powersync",
+      "name": "PowerSync",
+      "category": "sync-engines",
+      "url": "https://github.com/powersync-ja/powersync-service",
+      "repo": "powersync-ja/powersync-service",
+      "description": {
+        "en": "Backend-to-SQLite sync with a client upload queue.",
+        "ru": "Синхронизация серверной БД с SQLite и клиентская очередь записи."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server + client uploads",
+        "ru": "Сервер + очередь записи"
+      },
+      "license": "Apache-2.0 (service)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/powersync-ja/powersync-service",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T15:50:38+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "cr-sqlite",
+      "name": "cr-sqlite",
+      "category": "sync-engines",
+      "url": "https://github.com/vlcn-io/cr-sqlite",
+      "repo": "vlcn-io/cr-sqlite",
+      "description": {
+        "en": "Extends SQLite with convergent multi-writer tables.",
+        "ru": "Расширяет SQLite реплицируемыми таблицами для нескольких авторов."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/vlcn-io/cr-sqlite",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-08-10T10:55:49+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "triplit",
+      "name": "Triplit",
+      "category": "sync-engines",
+      "url": "https://github.com/aspen-cloud/triplit",
+      "repo": "aspen-cloud/triplit",
+      "description": {
+        "en": "Full-stack database with subscriptions and field-level merging.",
+        "ru": "Общая база для сервера и клиента с подписками и слиянием полей."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "WebSocket client/server",
+        "ru": "WebSocket, клиент/сервер"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/aspen-cloud/triplit",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-01-19T12:33:40+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "category": "sync-engines",
+      "url": "https://github.com/rocicorp/mono",
+      "repo": "rocicorp/mono",
+      "description": {
+        "en": "Reactive queries and server reconciliation; offline reads only after disconnect.",
+        "ru": "Реактивные запросы и серверное согласование; после отключения только чтение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server reconciliation",
+        "ru": "Серверное согласование"
+      },
+      "license": "Apache-2.0 (repo)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://zero.rocicorp.dev/docs/connection",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T13:23:16+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "couchdb",
+      "name": "Apache CouchDB",
+      "category": "sync-engines",
+      "url": "https://github.com/apache/couchdb",
+      "repo": "apache/couchdb",
+      "description": {
+        "en": "JSON document database with multi-primary replication.",
+        "ru": "Документная JSON-БД с репликацией между независимыми узлами."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "HTTP replication",
+        "ru": "HTTP-репликация"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/apache/couchdb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T15:45:17+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "rxdb",
+      "name": "RxDB",
+      "category": "sync-engines",
+      "url": "https://github.com/pubkey/rxdb",
+      "repo": "pubkey/rxdb",
+      "description": {
+        "en": "Reactive client database with adaptable push/pull replication.",
+        "ru": "Реактивная клиентская БД с настраиваемой push/pull-репликацией."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Custom backend / plugins",
+        "ru": "Свой сервер / плагины"
+      },
+      "license": "Apache-2.0 (core)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://rxdb.info/replication.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T15:47:56+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "sync-gateway",
+      "name": "Couchbase Sync Gateway",
+      "category": "sync-engines",
+      "url": "https://github.com/couchbase/sync_gateway",
+      "repo": "couchbase/sync_gateway",
+      "description": {
+        "en": "Synchronization and access control for Couchbase Lite clients.",
+        "ru": "Синхронизация и управление доступом для клиентов Couchbase Lite."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Client/server",
+        "ru": "Клиент/сервер"
+      },
+      "license": "Mixed incl. BUSL-1.1",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T15:41:03+00:00"
       },
       "link_state": "unchecked"
     }

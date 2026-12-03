@@ -76,6 +76,7 @@ def render(data, lang):
         "",
         "[English](README.md) · **Русский**" if ru else "**English** · [Русский](README.ru.md)",
         "",
+        "[![Catalogue validation](https://github.com/Onmaynec/awesome-local-first/actions/workflows/validate.yml/badge.svg)](https://github.com/Onmaynec/awesome-local-first/actions/workflows/validate.yml)",
         "[![License: CC0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)",
         "[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)",
         "",
@@ -93,6 +94,7 @@ def render(data, lang):
     lines += [
         "- [Сравнение движков](docs/comparison.ru.md)" if ru else "- [Engine comparison](docs/comparison.md)",
         "- [Как дополнить каталог](CONTRIBUTING.md#ru)" if ru else "- [Contributing](CONTRIBUTING.md)",
+        "- [План развития](ROADMAP.md)" if ru else "- [Roadmap](ROADMAP.md)",
         "",
         "## Обозначения" if ru else "## Legend", "",
         ("**CRDT:** yes — встроены, no — не предусмотрены, optional — отдельная интеграция, unknown — не подтверждено, n/a — неприменимо."

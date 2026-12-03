@@ -2,6 +2,7 @@
 
 [English](README.md) · **Русский**
 
+[![Catalogue validation](https://github.com/Onmaynec/awesome-local-first/actions/workflows/validate.yml/badge.svg)](https://github.com/Onmaynec/awesome-local-first/actions/workflows/validate.yml)
 [![License: CC0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -9,13 +10,15 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**8 записей · 1 категорий.**
+**16 записей · 2 категорий.**
 
 ## Содержание
 
 - [CRDT-библиотеки](#crdt-libraries) (8)
+- [Движки синхронизации БД](#sync-engines) (8)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
+- [План развития](ROADMAP.md)
 
 ## Обозначения
 
@@ -41,6 +44,21 @@
 | [Rust CRDT](https://github.com/rust-crdt/rust-crdt) | Сериализуемые CRDT-примитивы Rust: множества, регистры, счётчики. | yes | Транспорт отдельно | Apache-2.0 | stale |
 | [Yjs](https://github.com/yjs/yjs) | Общие типы для текста, массивов и словарей; много интеграций с редакторами. | yes | Провайдеры / P2P | MIT | active |
 | [Yrs](https://github.com/y-crdt/y-crdt) | Реализация Yjs на Rust с привязками для других языков. | yes | Провайдеры / свой транспорт | MIT | active |
+
+<a id="sync-engines"></a>
+
+## Движки синхронизации БД
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Apache CouchDB](https://github.com/apache/couchdb) | Документная JSON-БД с репликацией между независимыми узлами. | no | HTTP-репликация | Apache-2.0 | active |
+| [Couchbase Sync Gateway](https://github.com/couchbase/sync_gateway) | Синхронизация и управление доступом для клиентов Couchbase Lite. | no | Клиент/сервер | Mixed incl. BUSL-1.1 | active |
+| [cr-sqlite](https://github.com/vlcn-io/cr-sqlite) | Расширяет SQLite реплицируемыми таблицами для нескольких авторов. | yes | Транспорт отдельно | MIT | active |
+| [Electric](https://github.com/neondatabase/electric) | Передаёт подмножества данных Postgres клиентам; только чтение. | no | Сервер → клиент (HTTP) | Apache-2.0 | active |
+| [PowerSync](https://github.com/powersync-ja/powersync-service) | Синхронизация серверной БД с SQLite и клиентская очередь записи. | no | Сервер + очередь записи | Apache-2.0 (service) | active |
+| [RxDB](https://github.com/pubkey/rxdb) | Реактивная клиентская БД с настраиваемой push/pull-репликацией. | optional | Свой сервер / плагины | Apache-2.0 (core) | active |
+| [Triplit](https://github.com/aspen-cloud/triplit) | Общая база для сервера и клиента с подписками и слиянием полей. | yes | WebSocket, клиент/сервер | AGPL-3.0 | active |
+| [Zero](https://github.com/rocicorp/mono) | Реактивные запросы и серверное согласование; после отключения только чтение. | no | Серверное согласование | Apache-2.0 (repo) | active |
 
 ## Участие
 

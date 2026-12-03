@@ -2,6 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
+[![Catalogue validation](https://github.com/Onmaynec/awesome-local-first/actions/workflows/validate.yml/badge.svg)](https://github.com/Onmaynec/awesome-local-first/actions/workflows/validate.yml)
 [![License: CC0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -9,13 +10,15 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**8 entries · 1 categories.**
+**16 entries · 2 categories.**
 
 ## Contents
 
 - [CRDT libraries](#crdt-libraries) (8)
+- [Sync engines (DB-level)](#sync-engines) (8)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
+- [Roadmap](ROADMAP.md)
 
 ## Legend
 
@@ -41,6 +44,21 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Rust CRDT](https://github.com/rust-crdt/rust-crdt) | Serializable Rust CRDT primitives (sets, registers, counters). | yes | Transport separate | Apache-2.0 | stale |
 | [Yjs](https://github.com/yjs/yjs) | Shared types for text, arrays and maps; lots of editor bindings. | yes | Providers / P2P | MIT | active |
 | [Yrs](https://github.com/y-crdt/y-crdt) | Rust implementation of Yjs, with bindings for other languages. | yes | Providers / custom | MIT | active |
+
+<a id="sync-engines"></a>
+
+## Sync engines (DB-level)
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Apache CouchDB](https://github.com/apache/couchdb) | JSON document database with multi-primary replication. | no | HTTP replication | Apache-2.0 | active |
+| [Couchbase Sync Gateway](https://github.com/couchbase/sync_gateway) | Synchronization and access control for Couchbase Lite clients. | no | Client/server | Mixed incl. BUSL-1.1 | active |
+| [cr-sqlite](https://github.com/vlcn-io/cr-sqlite) | Extends SQLite with convergent multi-writer tables. | yes | Transport separate | MIT | active |
+| [Electric](https://github.com/neondatabase/electric) | Streams subsets of Postgres data into clients; read-path only. | no | Server → client (HTTP) | Apache-2.0 | active |
+| [PowerSync](https://github.com/powersync-ja/powersync-service) | Backend-to-SQLite sync with a client upload queue. | no | Server + client uploads | Apache-2.0 (service) | active |
+| [RxDB](https://github.com/pubkey/rxdb) | Reactive client database with adaptable push/pull replication. | optional | Custom backend / plugins | Apache-2.0 (core) | active |
+| [Triplit](https://github.com/aspen-cloud/triplit) | Full-stack database with subscriptions and field-level merging. | yes | WebSocket client/server | AGPL-3.0 | active |
+| [Zero](https://github.com/rocicorp/mono) | Reactive queries and server reconciliation; offline reads only after disconnect. | no | Server reconciliation | Apache-2.0 (repo) | active |
 
 ## Contributing
 
