@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**33 записей · 4 категорий.**
+**42 записей · 5 категорий.**
 
 ## Содержание
 
@@ -18,6 +18,7 @@
 - [Движки синхронизации БД](#sync-engines) (8)
 - [Full-stack фреймворки](#full-stack-frameworks) (8)
 - [Локальные базы данных](#local-databases) (9)
+- [P2P и сети](#p2p-networking) (9)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -92,6 +93,22 @@
 | [SQLite](https://sqlite.org/) | Встраиваемый SQL-движок и формат файлов приложения; без встроенной сетевой репликации. | no | Нет; реализуется приложением | Public domain | active |
 | [TinyBase](https://github.com/tinyplex/tinybase) | Реактивное хранилище таблиц и ключей с CRDT MergeableStore и адаптерами сохранения. | yes | Синхронизаторы / адаптеры | MIT | active |
 | [WatermelonDB](https://github.com/Nozbe/WatermelonDB) | Реактивная БД на основе SQLite для React и React Native; нужен собственный сервер синхронизации. | no | Push/pull API | MIT | active |
+
+<a id="p2p-networking"></a>
+
+## P2P и сети
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Hypercore](https://github.com/holepunchto/hypercore) | Реплицируемые подписанные журналы с добавлением в конец. | no | Репликация журнала | MIT | active |
+| [Hyperswarm](https://github.com/holepunchto/hyperswarm) | Поиск узлов и шифрованные соединения через DHT. | n/a | P2P-транспорт | MIT | active |
+| [Iroh](https://github.com/n0-computer/iroh) | QUIC-соединения по публичным ключам с обходом NAT. | n/a | Прямое / ретранслятор | MIT OR Apache-2.0 | active |
+| [js-libp2p](https://github.com/libp2p/js-libp2p) | Комбинируемые транспорты, поиск узлов и мультиплексирование потоков. | n/a | P2P-транспорт | Apache-2.0 | active |
+| [Kubo (IPFS)](https://github.com/ipfs/kubo) | IPFS-узел на Go для обмена контентно-адресуемыми блоками. | no | P2P / Bitswap | MIT OR Apache-2.0 | active |
+| [Nostr NIPs](https://github.com/nostr-protocol/nips) | Спецификации подписанных событий, передаваемых через ретрансляторы. | n/a | Клиент / ретранслятор | Public domain | active |
+| [PeerJS](https://github.com/peers/peerjs) | Упрощённый API WebRTC для передачи данных и медиа. | n/a | WebRTC / сигнализация | MIT | active |
+| [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent для браузеров (WebRTC) и Node.js. | no | P2P-передача файлов | MIT | active |
+| [y-webrtc](https://github.com/yjs/y-webrtc) | Соединяет документы Yjs по WebRTC; нужна сигнализация. | optional | WebRTC-узлы | MIT | stale |
 
 ## Участие
 

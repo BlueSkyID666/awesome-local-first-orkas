@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**33 entries · 4 categories.**
+**42 entries · 5 categories.**
 
 ## Contents
 
@@ -18,6 +18,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Sync engines (DB-level)](#sync-engines) (8)
 - [Full-stack frameworks](#full-stack-frameworks) (8)
 - [Local databases](#local-databases) (9)
+- [P2P & networking](#p2p-networking) (9)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -92,6 +93,22 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [SQLite](https://sqlite.org/) | Embedded SQL engine and application file format; no built-in runtime replication. | no | None; application-defined | Public domain | active |
 | [TinyBase](https://github.com/tinyplex/tinybase) | Reactive key-value/table store with MergeableStore CRDT and persistence adapters. | yes | Synchronizers / adapters | MIT | active |
 | [WatermelonDB](https://github.com/Nozbe/WatermelonDB) | Reactive SQLite-oriented database for React and React Native; bring your own sync backend. | no | Push/pull API | MIT | active |
+
+<a id="p2p-networking"></a>
+
+## P2P & networking
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Hypercore](https://github.com/holepunchto/hypercore) | Replicable, signed append-only logs. | no | Log replication | MIT | active |
+| [Hyperswarm](https://github.com/holepunchto/hyperswarm) | Peer discovery and encrypted connections using a DHT. | n/a | P2P transport | MIT | active |
+| [Iroh](https://github.com/n0-computer/iroh) | QUIC connections addressed by public keys, with NAT traversal. | n/a | Direct / relay | MIT OR Apache-2.0 | active |
+| [js-libp2p](https://github.com/libp2p/js-libp2p) | Composable transports, peer discovery and stream multiplexing. | n/a | P2P transport | Apache-2.0 | active |
+| [Kubo (IPFS)](https://github.com/ipfs/kubo) | Go IPFS node for exchanging content-addressed blocks. | no | P2P / Bitswap | MIT OR Apache-2.0 | active |
+| [Nostr NIPs](https://github.com/nostr-protocol/nips) | Specifications for signed events shared via relays. | n/a | Client / relay | Public domain | active |
+| [PeerJS](https://github.com/peers/peerjs) | A simpler WebRTC API for data and media connections. | n/a | WebRTC / signaling | MIT | active |
+| [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent for browsers (WebRTC) and Node.js. | no | P2P file transfer | MIT | active |
+| [y-webrtc](https://github.com/yjs/y-webrtc) | Connects Yjs documents over WebRTC; needs signaling. | optional | WebRTC peers | MIT | stale |
 
 ## Contributing
 
