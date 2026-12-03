@@ -14,6 +14,11 @@
       "id": "full-stack-frameworks",
       "en": "Full-stack frameworks",
       "ru": "Full-stack фреймворки"
+    },
+    {
+      "id": "local-databases",
+      "en": "Local databases",
+      "ru": "Локальные базы данных"
     }
   ],
   "entries": [
@@ -614,6 +619,231 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-11-21T20:38:07+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "category": "local-databases",
+      "url": "https://sqlite.org/",
+      "repo": "sqlite/sqlite",
+      "description": {
+        "en": "Embedded SQL engine and application file format; no built-in runtime replication.",
+        "ru": "Встраиваемый SQL-движок и формат файлов приложения; без встроенной сетевой репликации."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None; application-defined",
+        "ru": "Нет; реализуется приложением"
+      },
+      "license": "Public domain",
+      "stage": "active",
+      "status": "active",
+      "source": "https://sqlite.org/copyright.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T16:30:21+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "pglite",
+      "name": "PGlite",
+      "category": "local-databases",
+      "url": "https://github.com/electric-sql/pglite",
+      "repo": "electric-sql/pglite",
+      "description": {
+        "en": "PostgreSQL compiled to WebAssembly, with optional durable storage and live queries.",
+        "ru": "PostgreSQL в WebAssembly с опциональным постоянным хранилищем и реактивными запросами."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Optional Electric read sync",
+        "ru": "Опциональная доставка чтений Electric"
+      },
+      "license": "Apache-2.0 (wrapper)",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://pglite.dev/docs/sync",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T16:32:14+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "pouchdb",
+      "name": "Apache PouchDB",
+      "category": "local-databases",
+      "url": "https://github.com/apache/pouchdb",
+      "repo": "apache/pouchdb",
+      "description": {
+        "en": "Browser-friendly document database implementing CouchDB replication.",
+        "ru": "Документная БД для браузера, совместимая с протоколом репликации CouchDB."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "CouchDB replication",
+        "ru": "Репликация CouchDB"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://pouchdb.com/guides/conflicts.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T10:23:01+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "tinybase",
+      "name": "TinyBase",
+      "category": "local-databases",
+      "url": "https://github.com/tinyplex/tinybase",
+      "repo": "tinyplex/tinybase",
+      "description": {
+        "en": "Reactive key-value/table store with MergeableStore CRDT and persistence adapters.",
+        "ru": "Реактивное хранилище таблиц и ключей с CRDT MergeableStore и адаптерами сохранения."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Synchronizers / adapters",
+        "ru": "Синхронизаторы / адаптеры"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://tinybase.org/guides/synchronization/using-a-mergeablestore/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-18T20:24:25+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "watermelondb",
+      "name": "WatermelonDB",
+      "category": "local-databases",
+      "url": "https://github.com/Nozbe/WatermelonDB",
+      "repo": "Nozbe/WatermelonDB",
+      "description": {
+        "en": "Reactive SQLite-oriented database for React and React Native; bring your own sync backend.",
+        "ru": "Реактивная БД на основе SQLite для React и React Native; нужен собственный сервер синхронизации."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Push/pull API",
+        "ru": "Push/pull API"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://watermelondb.dev/docs/Sync/Intro",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-16T12:21:16+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "fireproof",
+      "name": "Fireproof",
+      "category": "local-databases",
+      "url": "https://github.com/fireproof-storage/fireproof",
+      "repo": "fireproof-storage/fireproof",
+      "description": {
+        "en": "Embedded document ledger with Merkle CRDTs and encrypted content-addressed sync.",
+        "ru": "Встраиваемая документная БД с Merkle CRDT и шифрованной контентно-адресуемой синхронизацией."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Storage gateways",
+        "ru": "Шлюзы хранилищ"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://use-fireproof.com/docs/architecture/core/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-18T13:07:36+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "dexie",
+      "name": "Dexie.js",
+      "category": "local-databases",
+      "url": "https://github.com/dexie/Dexie.js",
+      "repo": "dexie/Dexie.js",
+      "description": {
+        "en": "IndexedDB wrapper with live queries and optional Dexie Cloud synchronization.",
+        "ru": "Обёртка IndexedDB с реактивными запросами; синхронизация через опциональный Dexie Cloud."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Optional Dexie Cloud",
+        "ru": "Опциональный Dexie Cloud"
+      },
+      "license": "Apache-2.0 (library)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/dexie/Dexie.js",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-28T06:33:34+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "realm-js",
+      "name": "Realm JS (community)",
+      "category": "local-databases",
+      "url": "https://github.com/realm/realm-js/tree/community",
+      "repo": "realm/realm-js",
+      "description": {
+        "en": "On-device object database for JS/TS; community build excludes deprecated Atlas Device Sync.",
+        "ru": "Локальная объектная БД для JS/TS; community-сборка не включает прекращённый Atlas Device Sync."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None in community build",
+        "ru": "Нет в community-сборке"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/realm/realm-js/tree/community",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T17:34:30+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "orbitdb",
+      "name": "OrbitDB",
+      "category": "local-databases",
+      "url": "https://github.com/orbitdb/orbitdb",
+      "repo": "orbitdb/orbitdb",
+      "description": {
+        "en": "Peer-replicated event logs, documents and key-value stores on Merkle-CRDTs.",
+        "ru": "Распределённые журналы, документы и key-value хранилища на Merkle CRDT."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "IPFS / libp2p",
+        "ru": "IPFS / libp2p"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/orbitdb/orbitdb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T09:50:59+00:00"
       },
       "link_state": "unchecked"
     }

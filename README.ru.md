@@ -10,13 +10,14 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**24 записей · 3 категорий.**
+**33 записей · 4 категорий.**
 
 ## Содержание
 
 - [CRDT-библиотеки](#crdt-libraries) (8)
 - [Движки синхронизации БД](#sync-engines) (8)
 - [Full-stack фреймворки](#full-stack-frameworks) (8)
+- [Локальные базы данных](#local-databases) (9)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -75,6 +76,22 @@
 | [LiveStore](https://github.com/livestorejs/livestore) | Реактивное состояние SQLite на основе синхронизируемого журнала событий. | no | Журнал событий / провайдер | Apache-2.0 | beta |
 | [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub. | yes | P2P / брокеры | MIT OR Apache-2.0 | beta |
 | [Verdant](https://github.com/a-type/verdant) | Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence. | yes | HTTP / WebSocket | MIT | beta |
+
+<a id="local-databases"></a>
+
+## Локальные базы данных
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Apache PouchDB](https://github.com/apache/pouchdb) | Документная БД для браузера, совместимая с протоколом репликации CouchDB. | no | Репликация CouchDB | Apache-2.0 | active |
+| [Dexie.js](https://github.com/dexie/Dexie.js) | Обёртка IndexedDB с реактивными запросами; синхронизация через опциональный Dexie Cloud. | no | Опциональный Dexie Cloud | Apache-2.0 (library) | active |
+| [Fireproof](https://github.com/fireproof-storage/fireproof) | Встраиваемая документная БД с Merkle CRDT и шифрованной контентно-адресуемой синхронизацией. | yes | Шлюзы хранилищ | Apache-2.0 | active |
+| [OrbitDB](https://github.com/orbitdb/orbitdb) | Распределённые журналы, документы и key-value хранилища на Merkle CRDT. | yes | IPFS / libp2p | MIT | active |
+| [PGlite](https://github.com/electric-sql/pglite) | PostgreSQL в WebAssembly с опциональным постоянным хранилищем и реактивными запросами. | no | Опциональная доставка чтений Electric | Apache-2.0 (wrapper) | beta |
+| [Realm JS (community)](https://github.com/realm/realm-js/tree/community) | Локальная объектная БД для JS/TS; community-сборка не включает прекращённый Atlas Device Sync. | no | Нет в community-сборке | Apache-2.0 | active |
+| [SQLite](https://sqlite.org/) | Встраиваемый SQL-движок и формат файлов приложения; без встроенной сетевой репликации. | no | Нет; реализуется приложением | Public domain | active |
+| [TinyBase](https://github.com/tinyplex/tinybase) | Реактивное хранилище таблиц и ключей с CRDT MergeableStore и адаптерами сохранения. | yes | Синхронизаторы / адаптеры | MIT | active |
+| [WatermelonDB](https://github.com/Nozbe/WatermelonDB) | Реактивная БД на основе SQLite для React и React Native; нужен собственный сервер синхронизации. | no | Push/pull API | MIT | active |
 
 ## Участие
 

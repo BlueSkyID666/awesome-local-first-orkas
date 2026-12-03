@@ -10,13 +10,14 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**24 entries · 3 categories.**
+**33 entries · 4 categories.**
 
 ## Contents
 
 - [CRDT libraries](#crdt-libraries) (8)
 - [Sync engines (DB-level)](#sync-engines) (8)
 - [Full-stack frameworks](#full-stack-frameworks) (8)
+- [Local databases](#local-databases) (9)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -75,6 +76,22 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [LiveStore](https://github.com/livestorejs/livestore) | Reactive SQLite state built from a synchronized event log. | no | Event log / provider | Apache-2.0 | beta |
 | [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror. | yes | P2P / brokers | MIT OR Apache-2.0 | beta |
 | [Verdant](https://github.com/a-type/verdant) | IndexedDB-backed, typed documents with an optional sync server and presence. | yes | HTTP / WebSocket | MIT | beta |
+
+<a id="local-databases"></a>
+
+## Local databases
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Apache PouchDB](https://github.com/apache/pouchdb) | Browser-friendly document database implementing CouchDB replication. | no | CouchDB replication | Apache-2.0 | active |
+| [Dexie.js](https://github.com/dexie/Dexie.js) | IndexedDB wrapper with live queries and optional Dexie Cloud synchronization. | no | Optional Dexie Cloud | Apache-2.0 (library) | active |
+| [Fireproof](https://github.com/fireproof-storage/fireproof) | Embedded document ledger with Merkle CRDTs and encrypted content-addressed sync. | yes | Storage gateways | Apache-2.0 | active |
+| [OrbitDB](https://github.com/orbitdb/orbitdb) | Peer-replicated event logs, documents and key-value stores on Merkle-CRDTs. | yes | IPFS / libp2p | MIT | active |
+| [PGlite](https://github.com/electric-sql/pglite) | PostgreSQL compiled to WebAssembly, with optional durable storage and live queries. | no | Optional Electric read sync | Apache-2.0 (wrapper) | beta |
+| [Realm JS (community)](https://github.com/realm/realm-js/tree/community) | On-device object database for JS/TS; community build excludes deprecated Atlas Device Sync. | no | None in community build | Apache-2.0 | active |
+| [SQLite](https://sqlite.org/) | Embedded SQL engine and application file format; no built-in runtime replication. | no | None; application-defined | Public domain | active |
+| [TinyBase](https://github.com/tinyplex/tinybase) | Reactive key-value/table store with MergeableStore CRDT and persistence adapters. | yes | Synchronizers / adapters | MIT | active |
+| [WatermelonDB](https://github.com/Nozbe/WatermelonDB) | Reactive SQLite-oriented database for React and React Native; bring your own sync backend. | no | Push/pull API | MIT | active |
 
 ## Contributing
 

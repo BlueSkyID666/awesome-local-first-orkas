@@ -35,6 +35,42 @@
 CRDT обеспечивает сходимость структуры данных. Бизнес-ограничения,
 конфиденциальность и смысловые конфликты остаются задачей приложения.
 
+## Фреймворки приложений
+
+| Фреймворк | Данные клиента | Запись без сети | Синхронизация / разрешение конфликтов |
+| --- | --- | --- | --- |
+| [Jazz 2.0](https://jazz.tools/docs/setup/web-client/local-first-client) | Локальная реплика при включении | Да, в режиме local-first | Фоновая отправка; авторизация и согласование на сервере |
+| [Evolu](https://www.evolu.dev/docs/relay) | SQLite | Да | CRDT-изменения через шифрованные ретрансляторы; прямой P2P в планах |
+| [DXOS](https://dxos.org/docs/echo/introduction/) | Графовое хранилище ECHO | Да | P2P-репликация CRDT |
+| [Verdant](https://verdant.dev/docs/intro) | Документы IndexedDB | Да | Опциональный сервер, HTTP и WebSocket, метаданные CRDT |
+| [LiveStore](https://github.com/livestorejs/livestore) | Реактивная проекция SQLite | Да | Журнал событий, провайдер синхронизации, настраиваемое слияние |
+| [Instant](https://github.com/instantdb/instant) | Кэш клиента | Оптимистичные изменения; проверяйте сохранность после перезапуска | Серверная синхронизация и откат |
+| [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Связанные локальные репозитории | Offline-first (alpha) | Шифрованная P2P-репликация и CRDT |
+| [GUN](https://gun.eco/docs/Introduction) | Локальный граф данных | Да, для сохранённых данных графа | Репликация между узлами и разрешение конфликтов |
+
+Тонкий клиент Jazz не является офлайн-БД; локальная запись может быть отклонена
+сервером после восстановления связи. DXOS использует source-available лицензию
+FSL-1.1-Apache-2.0, а не неограниченную Apache-2.0. Проверьте условия
+[лицензии](https://github.com/dxos/dxos/blob/main/LICENSE) для вашего сценария.
+
+## Локальные базы данных и хранилища
+
+| База данных | Модель / хранение | Репликация | Разрешение конфликтов |
+| --- | --- | --- | --- |
+| [SQLite](https://sqlite.org/) | Реляционная, локальный файл | Отдельный слой приложения | Локальные транзакции; удалённое слияние реализуется приложением |
+| [PGlite](https://pglite.dev/docs/sync) | Встраиваемый Postgres / WASM, опциональное хранение | Расширение Electric для чтения (alpha) | Локальные транзакции; для серверной записи нужен отдельный путь |
+| [Apache PouchDB](https://pouchdb.com/guides/conflicts.html) | Документы в браузере или Node | Репликация CouchDB | Конфликты ревизий; приложение может изучить конкурирующие версии |
+| [TinyBase](https://tinybase.org/guides/synchronization/using-a-mergeablestore/) | Реактивные таблицы и значения, адаптеры сохранения | Синхронизатор | CRDT MergeableStore; нужен совместимый адаптер |
+| [WatermelonDB](https://watermelondb.dev/docs/Implementation/SyncImpl) | Реактивные реляционные данные | Pull и push через свой сервер | По умолчанию локальные изменения имеют приоритет на уровне столбцов |
+| [Fireproof](https://use-fireproof.com/docs/architecture/core/) | Журнал документов, шифрованные контентно-адресуемые блоки | Шлюзы хранилищ | Merkle CRDT |
+| [Dexie.js](https://github.com/dexie/Dexie.js) | IndexedDB | Опциональный Dexie Cloud | Зависит от выбранного слоя синхронизации |
+| [Realm JS (community)](https://github.com/realm/realm-js/tree/community) | Локальная объектная БД | Без встроенного Device Sync | Реализуется приложением |
+| [OrbitDB](https://github.com/orbitdb/orbitdb) | Журнал событий, документы, key-value | IPFS и libp2p | Журнал операций Merkle CRDT |
+
+Локальная БД полезна и без сети. Обязательно проверяйте сохранение: экземпляр
+PGlite в памяти или хранилище TinyBase без соответствующего адаптера не переживёт
+перезапуск. В community-сборке Realm нет прекращённого сервиса Atlas Device Sync.
+
 ## Что проверить до выбора
 
 - Создайте записи без сети и перезапустите приложение.

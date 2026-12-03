@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/link-check.yml'
       - 'scripts/check_links.py'
+      - 'data/entries.json'
 
 permissions:
   contents: write
