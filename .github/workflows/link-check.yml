@@ -1,0 +1,56 @@
+name: Weekly link check
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: weekly-link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/check_links.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python scripts/render.py
+      - run: python -m unittest discover -s tests -v
+      - name: Save updated catalogue and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/entries.json README.md README.ru.md report.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly link check"
+            git push origin HEAD:main
+          fi
+      - name: Flag findings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Weekly link check findings / Проверка ссылок"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number,title --jq '.[] | select(.title == "Weekly link check findings / Проверка ссылок") | .number' | head -n 1)
+          if grep -Eq '^Findings / Замечания: [1-9][0-9]*$' report.md; then
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file report.md
+            else
+              gh issue create --title "$title" --body-file report.md
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Latest check is clear. / Последняя проверка прошла без замечаний."
+          fi
