@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**42 записей · 5 категорий.**
+**53 записей · 6 категорий.**
 
 ## Содержание
 
@@ -19,6 +19,7 @@
 - [Full-stack фреймворки](#full-stack-frameworks) (8)
 - [Локальные базы данных](#local-databases) (9)
 - [P2P и сети](#p2p-networking) (9)
+- [Хранение и сохранность данных](#storage-persistence) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -109,6 +110,24 @@
 | [PeerJS](https://github.com/peers/peerjs) | Упрощённый API WebRTC для передачи данных и медиа. | n/a | WebRTC / сигнализация | MIT | active |
 | [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent для браузеров (WebRTC) и Node.js. | no | P2P-передача файлов | MIT | active |
 | [y-webrtc](https://github.com/yjs/y-webrtc) | Соединяет документы Yjs по WebRTC; нужна сигнализация. | optional | WebRTC-узлы | MIT | stale |
+
+<a id="storage-persistence"></a>
+
+## Хранение и сохранность данных
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [absurd-sql](https://github.com/jlongster/absurd-sql) | Хранит блоки базы SQLite в IndexedDB. | no | Только локально | MIT | stale |
+| [idb](https://github.com/jakearchibald/idb) | API IndexedDB на промисах с поддержкой TypeScript. | no | Только локально | ISC | active |
+| [idb-keyval](https://github.com/jakearchibald/idb-keyval) | Небольшое асинхронное key-value хранилище на IndexedDB. | no | Только локально | Apache-2.0 | active |
+| [Level](https://github.com/Level/level) | Упорядоченное key-value хранилище для Node.js и браузеров. | no | Только локально | MIT | active |
+| [LightningFS](https://github.com/isomorphic-git/lightning-fs) | Файловая система браузера на IndexedDB, полезна с isomorphic-git. | no | Только локально | MIT | active |
+| [localForage](https://github.com/localForage/localForage) | Асинхронное хранилище браузера с запасными API. | no | Только локально | Apache-2.0 | stale |
+| [MMKV](https://github.com/Tencent/MMKV) | Key-value хранилище на mmap для мобильных и других нативных платформ. | no | Только локально | BSD-3-Clause | active |
+| [sql.js](https://github.com/sql-js/sql.js) | SQLite в памяти через WASM; импорт и экспорт файла базы. | no | Ручной экспорт | MIT | active |
+| [SQLocal](https://github.com/DallasHoff/sqlocal) | SQLite в веб-воркере с сохранением в OPFS. | no | Локально / между вкладками | MIT | active |
+| [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM с JavaScript VFS для хранения в браузере. | no | Только локально | MIT | active |
+| [ZenFS](https://github.com/zen-fs/core) | Файловая система в стиле Node.js со сменными бэкендами, включая браузер. | no | Зависит от бэкенда | LGPL-3.0-or-later | active |
 
 ## Участие
 

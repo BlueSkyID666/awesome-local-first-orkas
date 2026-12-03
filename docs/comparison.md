@@ -73,6 +73,37 @@ an in-memory PGlite instance or TinyBase store is not a durable offline store
 until it has an appropriate persistence configuration. Realm's community build
 does not include the discontinued Atlas Device Sync service.
 
+## Network and peer discovery
+
+| Component | Network model | Responsibility left to the application |
+| --- | --- | --- |
+| [js-libp2p](https://github.com/libp2p/js-libp2p) | Configurable peer transports and discovery | Replication protocol and durable data |
+| [Hyperswarm](https://github.com/holepunchto/hyperswarm) | DHT peer discovery and encrypted connections | Data exchange and authorization |
+| [Iroh](https://github.com/n0-computer/iroh) | QUIC; direct connections with relay fallback | Application protocol and local persistence |
+| [Kubo](https://github.com/ipfs/kubo) | IPFS content-addressed blocks | Pinning/availability; mutable data and merge strategy |
+| [Nostr](https://github.com/nostr-protocol/nips/blob/master/01.md) | Signed events through relays | Local cache, relay selection and application semantics |
+| [y-webrtc](https://github.com/yjs/y-webrtc) | Yjs updates via WebRTC peers and signaling | Durable Yjs storage; verify current maintenance |
+
+Direct connections are not guaranteed behind NAT or restrictive firewalls.
+Test with a relay unavailable and after every peer has gone offline.
+Content addressing verifies block identity, not continued availability.
+
+## Browser and device persistence
+
+| Component | Storage | Things to check |
+| --- | --- | --- |
+| [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM with VFS choices | Compatibility and transaction/locking constraints of the selected VFS |
+| [SQLocal](https://sqlocal.dev/guide/introduction) | SQLite / OPFS | Worker and browser support; multi-tab access |
+| [sql.js](https://github.com/sql-js/sql.js) | In-memory SQLite | Explicit export and re-import for durable storage |
+| [idb](https://github.com/jakearchibald/idb) | IndexedDB | Schema upgrades, transaction lifetime |
+| [ZenFS](https://github.com/zen-fs/core) | Filesystem with swappable backends | Browser adapter requirements and actual durability |
+| [MMKV](https://github.com/Tencent/MMKV) | Memory-mapped native key-value store | Platform-specific multi-process behavior and backup |
+
+These stores don't replicate writes across devices for you. Browser storage may
+be quota-limited or evicted; test reloads, concurrent tabs and recovery from
+a failed save. Treat older adapters such as absurd-sql and localForage as
+maintenance-sensitive dependencies, not automatically broken ones.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

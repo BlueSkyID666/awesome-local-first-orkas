@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**42 entries · 5 categories.**
+**53 entries · 6 categories.**
 
 ## Contents
 
@@ -19,6 +19,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Full-stack frameworks](#full-stack-frameworks) (8)
 - [Local databases](#local-databases) (9)
 - [P2P & networking](#p2p-networking) (9)
+- [Storage & persistence](#storage-persistence) (11)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -109,6 +110,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [PeerJS](https://github.com/peers/peerjs) | A simpler WebRTC API for data and media connections. | n/a | WebRTC / signaling | MIT | active |
 | [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent for browsers (WebRTC) and Node.js. | no | P2P file transfer | MIT | active |
 | [y-webrtc](https://github.com/yjs/y-webrtc) | Connects Yjs documents over WebRTC; needs signaling. | optional | WebRTC peers | MIT | stale |
+
+<a id="storage-persistence"></a>
+
+## Storage & persistence
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [absurd-sql](https://github.com/jlongster/absurd-sql) | Stores SQLite database blocks in IndexedDB. | no | Local only | MIT | stale |
+| [idb](https://github.com/jakearchibald/idb) | Promise-based IndexedDB API with TypeScript support. | no | Local only | ISC | active |
+| [idb-keyval](https://github.com/jakearchibald/idb-keyval) | Small async key-value store backed by IndexedDB. | no | Local only | Apache-2.0 | active |
+| [Level](https://github.com/Level/level) | Ordered key-value interface for Node.js and browsers. | no | Local only | MIT | active |
+| [LightningFS](https://github.com/isomorphic-git/lightning-fs) | Browser filesystem backed by IndexedDB; useful with isomorphic-git. | no | Local only | MIT | active |
+| [localForage](https://github.com/localForage/localForage) | Async browser storage with fallbacks to older APIs. | no | Local only | Apache-2.0 | stale |
+| [MMKV](https://github.com/Tencent/MMKV) | Memory-mapped key-value storage for mobile and other native platforms. | no | Local only | BSD-3-Clause | active |
+| [sql.js](https://github.com/sql-js/sql.js) | In-memory SQLite compiled to WASM; import/export database bytes. | no | Manual export | MIT | active |
+| [SQLocal](https://github.com/DallasHoff/sqlocal) | SQLite in a web worker, persisted to OPFS. | no | Local / cross-tab | MIT | active |
+| [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM with JavaScript VFS options for browser persistence. | no | Local only | MIT | active |
+| [ZenFS](https://github.com/zen-fs/core) | Node-style filesystem with pluggable backends, including browser adapters. | no | Backend-dependent | LGPL-3.0-or-later | active |
 
 ## Contributing
 

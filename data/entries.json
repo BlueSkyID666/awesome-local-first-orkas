@@ -24,6 +24,11 @@
       "id": "p2p-networking",
       "en": "P2P & networking",
       "ru": "P2P и сети"
+    },
+    {
+      "id": "storage-persistence",
+      "en": "Storage & persistence",
+      "ru": "Хранение и сохранность данных"
     }
   ],
   "entries": [
@@ -1074,6 +1079,281 @@
       "github": {
         "archived": false,
         "pushed_at": "2024-04-28T12:26:31+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "wa-sqlite",
+      "name": "wa-sqlite",
+      "category": "storage-persistence",
+      "url": "https://github.com/rhashimoto/wa-sqlite",
+      "repo": "rhashimoto/wa-sqlite",
+      "description": {
+        "en": "SQLite WASM with JavaScript VFS options for browser persistence.",
+        "ru": "SQLite WASM с JavaScript VFS для хранения в браузере."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/rhashimoto/wa-sqlite",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-18T20:43:53+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "sql-js",
+      "name": "sql.js",
+      "category": "storage-persistence",
+      "url": "https://github.com/sql-js/sql.js",
+      "repo": "sql-js/sql.js",
+      "description": {
+        "en": "In-memory SQLite compiled to WASM; import/export database bytes.",
+        "ru": "SQLite в памяти через WASM; импорт и экспорт файла базы."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Manual export",
+        "ru": "Ручной экспорт"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sql-js/sql.js",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T16:34:25+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "absurd-sql",
+      "name": "absurd-sql",
+      "category": "storage-persistence",
+      "url": "https://github.com/jlongster/absurd-sql",
+      "repo": "jlongster/absurd-sql",
+      "description": {
+        "en": "Stores SQLite database blocks in IndexedDB.",
+        "ru": "Хранит блоки базы SQLite в IndexedDB."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/jlongster/absurd-sql",
+      "github": {
+        "archived": false,
+        "pushed_at": "2023-08-06T03:06:36+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "idb",
+      "name": "idb",
+      "category": "storage-persistence",
+      "url": "https://github.com/jakearchibald/idb",
+      "repo": "jakearchibald/idb",
+      "description": {
+        "en": "Promise-based IndexedDB API with TypeScript support.",
+        "ru": "API IndexedDB на промисах с поддержкой TypeScript."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "ISC",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/jakearchibald/idb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-06T08:17:37+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "idb-keyval",
+      "name": "idb-keyval",
+      "category": "storage-persistence",
+      "url": "https://github.com/jakearchibald/idb-keyval",
+      "repo": "jakearchibald/idb-keyval",
+      "description": {
+        "en": "Small async key-value store backed by IndexedDB.",
+        "ru": "Небольшое асинхронное key-value хранилище на IndexedDB."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/jakearchibald/idb-keyval",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-07-08T10:34:33+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "localforage",
+      "name": "localForage",
+      "category": "storage-persistence",
+      "url": "https://github.com/localForage/localForage",
+      "repo": "localForage/localForage",
+      "description": {
+        "en": "Async browser storage with fallbacks to older APIs.",
+        "ru": "Асинхронное хранилище браузера с запасными API."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/localForage/localForage",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-07-30T20:27:14+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "lightning-fs",
+      "name": "LightningFS",
+      "category": "storage-persistence",
+      "url": "https://github.com/isomorphic-git/lightning-fs",
+      "repo": "isomorphic-git/lightning-fs",
+      "description": {
+        "en": "Browser filesystem backed by IndexedDB; useful with isomorphic-git.",
+        "ru": "Файловая система браузера на IndexedDB, полезна с isomorphic-git."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/isomorphic-git/lightning-fs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-31T10:08:33+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "zenfs",
+      "name": "ZenFS",
+      "category": "storage-persistence",
+      "url": "https://github.com/zen-fs/core",
+      "repo": "zen-fs/core",
+      "description": {
+        "en": "Node-style filesystem with pluggable backends, including browser adapters.",
+        "ru": "Файловая система в стиле Node.js со сменными бэкендами, включая браузер."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Backend-dependent",
+        "ru": "Зависит от бэкенда"
+      },
+      "license": "LGPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/zen-fs/core",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-23T01:41:06+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "level",
+      "name": "Level",
+      "category": "storage-persistence",
+      "url": "https://github.com/Level/level",
+      "repo": "Level/level",
+      "description": {
+        "en": "Ordered key-value interface for Node.js and browsers.",
+        "ru": "Упорядоченное key-value хранилище для Node.js и браузеров."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Level/level",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-05-02T00:40:26+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "mmkv",
+      "name": "MMKV",
+      "category": "storage-persistence",
+      "url": "https://github.com/Tencent/MMKV",
+      "repo": "Tencent/MMKV",
+      "description": {
+        "en": "Memory-mapped key-value storage for mobile and other native platforms.",
+        "ru": "Key-value хранилище на mmap для мобильных и других нативных платформ."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "BSD-3-Clause",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Tencent/MMKV",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T03:39:50+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "sqlocal",
+      "name": "SQLocal",
+      "category": "storage-persistence",
+      "url": "https://github.com/DallasHoff/sqlocal",
+      "repo": "DallasHoff/sqlocal",
+      "description": {
+        "en": "SQLite in a web worker, persisted to OPFS.",
+        "ru": "SQLite в веб-воркере с сохранением в OPFS."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local / cross-tab",
+        "ru": "Локально / между вкладками"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://sqlocal.dev/guide/introduction",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-12T05:44:43+00:00"
       },
       "link_state": "unchecked"
     }
