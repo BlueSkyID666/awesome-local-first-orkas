@@ -1,4 +1,211 @@
 {
-  "categories": [],
-  "entries": []
+  "categories": [
+    {
+      "id": "crdt-libraries",
+      "en": "CRDT libraries",
+      "ru": "CRDT-библиотеки"
+    }
+  ],
+  "entries": [
+    {
+      "id": "automerge",
+      "name": "Automerge",
+      "category": "crdt-libraries",
+      "url": "https://github.com/automerge/automerge",
+      "repo": "automerge/automerge",
+      "description": {
+        "en": "JSON-like collaborative documents with automatic merging.",
+        "ru": "Совместно редактируемые JSON-подобные документы с автоматическим слиянием."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/automerge/automerge",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T14:43:13+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "yjs",
+      "name": "Yjs",
+      "category": "crdt-libraries",
+      "url": "https://github.com/yjs/yjs",
+      "repo": "yjs/yjs",
+      "description": {
+        "en": "Shared types for text, arrays and maps; lots of editor bindings.",
+        "ru": "Общие типы для текста, массивов и словарей; много интеграций с редакторами."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Providers / P2P",
+        "ru": "Провайдеры / P2P"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/yjs/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-23T14:20:00+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "loro",
+      "name": "Loro",
+      "category": "crdt-libraries",
+      "url": "https://github.com/loro-dev/loro",
+      "repo": "loro-dev/loro",
+      "description": {
+        "en": "CRDTs for collaborative JSON, text and version history.",
+        "ru": "CRDT для совместной работы с JSON, текстом и историей версий."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/loro-dev/loro",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T11:08:58+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "json-joy",
+      "name": "json-joy",
+      "category": "crdt-libraries",
+      "url": "https://github.com/streamich/json-joy",
+      "repo": "streamich/json-joy",
+      "description": {
+        "en": "JSON CRDT implementation and editing utilities.",
+        "ru": "Реализация JSON CRDT и инструменты редактирования."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "Apache-2.0 (package)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/streamich/json-joy/blob/master/package.json",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-08T09:08:43+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "diamond-types",
+      "name": "Diamond Types",
+      "category": "crdt-libraries",
+      "url": "https://github.com/josephg/diamond-types",
+      "repo": "josephg/diamond-types",
+      "description": {
+        "en": "Experimental Rust CRDT for collaborative text.",
+        "ru": "Экспериментальная Rust-библиотека для совместного редактирования текста."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "ISC",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/josephg/diamond-types/blob/master/Cargo.toml",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-02T06:04:59+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "yrs",
+      "name": "Yrs",
+      "category": "crdt-libraries",
+      "url": "https://github.com/y-crdt/y-crdt",
+      "repo": "y-crdt/y-crdt",
+      "description": {
+        "en": "Rust implementation of Yjs, with bindings for other languages.",
+        "ru": "Реализация Yjs на Rust с привязками для других языков."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Providers / custom",
+        "ru": "Провайдеры / свой транспорт"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-20T11:15:30+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "rust-crdt",
+      "name": "Rust CRDT",
+      "category": "crdt-libraries",
+      "url": "https://github.com/rust-crdt/rust-crdt",
+      "repo": "rust-crdt/rust-crdt",
+      "description": {
+        "en": "Serializable Rust CRDT primitives (sets, registers, counters).",
+        "ru": "Сериализуемые CRDT-примитивы Rust: множества, регистры, счётчики."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/rust-crdt/rust-crdt",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-06-16T00:56:53+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "collabs",
+      "name": "Collabs",
+      "category": "crdt-libraries",
+      "url": "https://github.com/composablesys/collabs",
+      "repo": "composablesys/collabs",
+      "description": {
+        "en": "Composable collaborative data structures for TypeScript.",
+        "ru": "Композиция совместно редактируемых структур данных в TypeScript."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Custom network",
+        "ru": "Своя сеть"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/composablesys/collabs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-03-25T14:49:38+00:00"
+      },
+      "link_state": "unchecked"
+    }
+  ]
 }
