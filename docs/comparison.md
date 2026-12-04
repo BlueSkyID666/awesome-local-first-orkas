@@ -104,6 +104,40 @@ be quota-limited or evicted; test reloads, concurrent tabs and recovery from
 a failed save. Treat older adapters such as absurd-sql and localForage as
 maintenance-sensitive dependencies, not automatically broken ones.
 
+## Local-first applications in practice
+
+| Application | Local data | Sync | What to watch for |
+| --- | --- | --- | --- |
+| [Obsidian](https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata) | Markdown files in a vault | Optional Sync or external file sync | Plugins and settings are separate from notes; proprietary app |
+| [Logseq (DB)](https://github.com/logseq/logseq) | Local database graph | Experimental RTC | DB version is beta; make backups before using real data |
+| [Anytype](https://github.com/anyproto/anytype-ts) | Local encrypted objects | Peer connections and sync nodes | Keep recovery credentials and test export; desktop source-available |
+| [Joplin](https://github.com/laurent22/joplin) | Locally stored notes and resources | Optional sync target with E2EE | Client and server have different license terms; test conflict handling |
+| [Actual Budget](https://actualbudget.org/docs/getting-started/sync/) | Local budget data | Selected Actual server; optional E2EE | Sync encryption is not local disk encryption; keep independent backups |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Local workspace data | Optional collaboration server | Backend and native components have separate license terms |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | Browser autosave; offline PWA | Optional live rooms | Export important drawings rather than relying solely on browser storage |
+
+License scope matters: [Obsidian's terms](https://obsidian.md/license) are not an
+open-source license; its GitHub entry links to release information, not app source.
+[Anytype desktop](https://github.com/anyproto/anytype-ts/blob/develop/LICENSE.md)
+uses ASAL-1.0, [AFFiNE](https://github.com/toeverything/AFFiNE/blob/canary/LICENSE)
+mixes MIT and EE terms, and [Joplin](https://github.com/laurent22/joplin/blob/dev/LICENSE)
+has directory-specific exceptions to the client license.
+
+## Inspecting a broken local-first app
+
+| Symptom | Tool / starting point |
+| --- | --- |
+| Yjs replicas diverge or a shared type looks wrong | [Yjs Inspector](https://github.com/yjs/yjs-inspector) to examine document state and snapshots |
+| Need to explain an unexpected Loro merge | [Loro Inspector](https://github.com/loro-dev/loro-inspector) to walk history and the change graph |
+| Y-Sweet presence or document state seems inconsistent | [Y-Sweet debugger source](https://github.com/jamsocket/y-sweet/tree/main/debugger); old hosted documentation redirects |
+| SQLite data missing after a restart | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) to check files; open an exported copy in [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) |
+| Need repeatable local database inspection | [sqlite-utils](https://github.com/simonw/sqlite-utils) for scripted queries and transformations |
+| Any-Sync peers or permissions look wrong | [Any-Sync Tools](https://github.com/anyproto/any-sync-tools) for network diagnostics and ACL inspection |
+
+Use a copy or a synthetic document when debugging. Don't upload private replicas,
+credentials or production database snapshots to public inspection tools. A visual
+inspector helps explain a failure; it is not evidence that every replica converges.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

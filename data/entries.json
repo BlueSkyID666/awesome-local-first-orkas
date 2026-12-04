@@ -34,6 +34,11 @@
       "id": "applications",
       "en": "Applications",
       "ru": "Приложения"
+    },
+    {
+      "id": "developer-tools",
+      "en": "Developer tools",
+      "ru": "Инструменты разработчика"
     }
   ],
   "entries": [
@@ -1609,6 +1614,206 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-12-04T06:26:55+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "any-sync-tools",
+      "name": "Any-Sync Tools",
+      "category": "developer-tools",
+      "url": "https://github.com/anyproto/any-sync-tools",
+      "repo": "anyproto/any-sync-tools",
+      "description": {
+        "en": "Network configuration, connectivity diagnostics and space ACL inspection.",
+        "ru": "Настройка сети, диагностика соединений и просмотр ACL пространства."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Any-Sync diagnostics",
+        "ru": "Диагностика Any-Sync"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/anyproto/any-sync-tools",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-23T11:59:55+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "db-browser-sqlite",
+      "name": "DB Browser for SQLite",
+      "category": "developer-tools",
+      "url": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "repo": "sqlitebrowser/sqlitebrowser",
+      "description": {
+        "en": "Desktop GUI for inspecting and editing SQLite files.",
+        "ru": "Настольный интерфейс для просмотра и редактирования файлов SQLite."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "MPL-2.0 OR GPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T00:19:18+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "loro-inspector",
+      "name": "Loro Inspector",
+      "category": "developer-tools",
+      "url": "https://github.com/loro-dev/loro-inspector",
+      "repo": "loro-dev/loro-inspector",
+      "description": {
+        "en": "Explore Loro snapshots, document history and the change DAG.",
+        "ru": "Просмотр снимков Loro, истории документа и графа изменений."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Document inspection",
+        "ru": "Просмотр документа"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/loro-dev/loro-inspector",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-06-21T14:48:18+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "opfs-explorer",
+      "name": "OPFS Explorer",
+      "category": "developer-tools",
+      "url": "https://github.com/hasanbayatme/opfs-explorer",
+      "repo": "hasanbayatme/opfs-explorer",
+      "description": {
+        "en": "Browser DevTools panel for browsing, exporting and editing OPFS files.",
+        "ru": "Панель DevTools для просмотра, экспорта и редактирования файлов OPFS."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/hasanbayatme/opfs-explorer",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-01T15:02:45+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "sqlite-utils",
+      "name": "sqlite-utils",
+      "category": "developer-tools",
+      "url": "https://github.com/simonw/sqlite-utils",
+      "repo": "simonw/sqlite-utils",
+      "description": {
+        "en": "CLI and Python library for inspecting, importing and transforming SQLite data.",
+        "ru": "CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/simonw/sqlite-utils",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T22:52:20+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "sqlite-viewer",
+      "name": "SQLite Viewer",
+      "category": "developer-tools",
+      "url": "https://github.com/inloop/sqlite-viewer",
+      "repo": "inloop/sqlite-viewer",
+      "description": {
+        "en": "Browser-based viewer for SQLite database files.",
+        "ru": "Просмотр файлов SQLite в браузере."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/inloop/sqlite-viewer",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-07-22T08:57:47+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "y-sweet-debugger",
+      "name": "Y-Sweet debugger",
+      "category": "developer-tools",
+      "url": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
+      "repo": "jamsocket/y-sweet",
+      "description": {
+        "en": "Inspect Yjs document contents and presence from the Y-Sweet project.",
+        "ru": "Просмотр содержимого Yjs-документов и состояния присутствия в Y-Sweet."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Y-Sweet diagnostics",
+        "ru": "Диагностика Y-Sweet"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-12-04T19:28:33+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "yjs-inspector",
+      "name": "Yjs Inspector",
+      "category": "developer-tools",
+      "url": "https://github.com/yjs/yjs-inspector",
+      "repo": "yjs/yjs-inspector",
+      "description": {
+        "en": "Load a document, examine Yjs internals and export a snapshot.",
+        "ru": "Загрузка документа, изучение внутреннего состояния Yjs и экспорт снимка."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Document inspection",
+        "ru": "Просмотр документа"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/yjs-inspector",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T03:13:59+00:00"
       },
       "link_state": "unchecked"
     }

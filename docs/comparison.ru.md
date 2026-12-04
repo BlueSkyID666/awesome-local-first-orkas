@@ -102,6 +102,40 @@ PGlite в памяти или хранилище TinyBase без соответ�
 из нескольких вкладок и восстановление после сбоя записи. У старых адаптеров вроде
 absurd-sql и localForage учитывайте состояние поддержки, не считая их заведомо сломанными.
 
+## Local-first приложения на практике
+
+| Приложение | Локальные данные | Синхронизация | На что обратить внимание |
+| --- | --- | --- | --- |
+| [Obsidian](https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata) | Файлы Markdown в папке | Опциональная Sync или файловая синхронизация | Настройки и плагины отдельно от заметок; приложение закрытое |
+| [Logseq (DB)](https://github.com/logseq/logseq) | Локальный граф в БД | Экспериментальная RTC | Версия с БД в beta; делайте резервные копии |
+| [Anytype](https://github.com/anyproto/anytype-ts) | Локальные шифрованные объекты | P2P и узлы синхронизации | Сохраните данные для восстановления и проверьте экспорт; source-available |
+| [Joplin](https://github.com/laurent22/joplin) | Локальные заметки и вложения | Опциональная синхронизация с E2EE | Лицензии клиента и сервера различаются; проверьте конфликты |
+| [Actual Budget](https://actualbudget.org/docs/getting-started/sync/) | Локальные данные бюджета | Выбранный сервер Actual; опциональное E2EE | Шифрование синхронизации не шифрует локальный диск; нужны резервные копии |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Локальные данные рабочего пространства | Опциональный сервер совместной работы | Серверные и нативные компоненты имеют отдельные условия |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | Автосохранение в браузере; офлайн-PWA | Опциональная совместная работа | Экспортируйте важные рисунки, не полагаясь только на браузер |
+
+Область действия лицензии важна: [Obsidian](https://obsidian.md/license) — не
+открытый исходный код; ссылка в каталоге ведёт к репозиторию выпусков, а не приложения.
+[Anytype desktop](https://github.com/anyproto/anytype-ts/blob/develop/LICENSE.md)
+использует ASAL-1.0, [AFFiNE](https://github.com/toeverything/AFFiNE/blob/canary/LICENSE)
+сочетает условия MIT и EE, а у [Joplin](https://github.com/laurent22/joplin/blob/dev/LICENSE)
+есть отдельные лицензии для некоторых директорий.
+
+## Диагностика local-first приложения
+
+| Симптом | Инструмент или отправная точка |
+| --- | --- |
+| Реплики Yjs расходятся или общий тип выглядит неверно | [Yjs Inspector](https://github.com/yjs/yjs-inspector) для изучения состояния и снимков |
+| Нужно объяснить неожиданное слияние в Loro | [Loro Inspector](https://github.com/loro-dev/loro-inspector) для истории и графа изменений |
+| Некорректное состояние документа или присутствия в Y-Sweet | [Исходники Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger); старая документация перенаправляет |
+| После перезапуска пропали данные SQLite | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) для проверки файлов; откройте экспортированную копию в [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) |
+| Нужна воспроизводимая проверка локальной БД | [sqlite-utils](https://github.com/simonw/sqlite-utils) для запросов и преобразований скриптом |
+| Проблемы с узлами или правами Any-Sync | [Any-Sync Tools](https://github.com/anyproto/any-sync-tools) для диагностики сети и ACL |
+
+Для отладки используйте копию или искусственный тестовый документ. Не загружайте
+личные реплики, учётные данные или снимки рабочих баз данных в публичные инспекторы.
+Визуализатор помогает объяснить ошибку, но сам по себе не доказывает сходимость реплик.
+
 ## Что проверить до выбора
 
 - Создайте записи без сети и перезапустите приложение.
