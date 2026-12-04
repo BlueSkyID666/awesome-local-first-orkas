@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**53 entries · 6 categories.**
+**63 entries · 7 categories.**
 
 ## Contents
 
@@ -20,6 +20,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (9)
 - [P2P & networking](#p2p-networking) (9)
 - [Storage & persistence](#storage-persistence) (11)
+- [Applications](#applications) (10)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -128,6 +129,23 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [SQLocal](https://github.com/DallasHoff/sqlocal) | SQLite in a web worker, persisted to OPFS. | no | Local / cross-tab | MIT | active |
 | [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM with JavaScript VFS options for browser persistence. | no | Local only | MIT | active |
 | [ZenFS](https://github.com/zen-fs/core) | Node-style filesystem with pluggable backends, including browser adapters. | no | Backend-dependent | LGPL-3.0-or-later | active |
+
+<a id="applications"></a>
+
+## Applications
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Actual Budget](https://github.com/actualbudget/actual) | Personal budgeting with a local copy of the budget and optional server sync. | yes | Self-hosted server; optional E2EE | MIT | active |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Offline-capable workspace for documents, databases and whiteboards. | yes | Optional cloud / self-hosted | MIT + AFFiNE EE License | active |
+| [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Encrypted knowledge workspace built on local objects and any-sync. | yes | P2P / sync nodes | ASAL-1.0 | active |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Offline-capable desktop workspace with a Yrs-based collaborative data layer. | yes | AppFlowy Cloud / self-hosted | AGPL-3.0 | active |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | Sketching whiteboard with browser autosave and an offline PWA. | unknown | Optional live collaboration | MIT | active |
+| [Joplin (clients)](https://github.com/laurent22/joplin) | Offline-first notes and tasks; supports several sync targets and E2EE. | unknown | Optional server / cloud storage | AGPL-3.0-or-later | active |
+| [Logseq (DB version)](https://github.com/logseq/logseq) | Outliner and knowledge graph; database version and new RTC sync are experimental. | unknown | RTC (alpha) | AGPL-3.0 | beta |
+| [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
+| [SiYuan](https://github.com/siyuan-note/siyuan) | Local personal knowledge base with block references and snapshots. | unknown | Optional cloud sync | AGPL-3.0 | active |
+| [Trilium Notes](https://github.com/TriliumNext/Trilium) | Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync. | unknown | Self-hosted sync server | AGPL-3.0 | active |
 
 ## Contributing
 

@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**53 записей · 6 категорий.**
+**63 записей · 7 категорий.**
 
 ## Содержание
 
@@ -20,6 +20,7 @@
 - [Локальные базы данных](#local-databases) (9)
 - [P2P и сети](#p2p-networking) (9)
 - [Хранение и сохранность данных](#storage-persistence) (11)
+- [Приложения](#applications) (10)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -128,6 +129,23 @@
 | [SQLocal](https://github.com/DallasHoff/sqlocal) | SQLite в веб-воркере с сохранением в OPFS. | no | Локально / между вкладками | MIT | active |
 | [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM с JavaScript VFS для хранения в браузере. | no | Только локально | MIT | active |
 | [ZenFS](https://github.com/zen-fs/core) | Файловая система в стиле Node.js со сменными бэкендами, включая браузер. | no | Зависит от бэкенда | LGPL-3.0-or-later | active |
+
+<a id="applications"></a>
+
+## Приложения
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Actual Budget](https://github.com/actualbudget/actual) | Личный бюджет с локальной копией данных и синхронизацией через сервер. | yes | Свой сервер; опциональное E2EE | MIT | active |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Рабочее пространство для документов, баз и досок с офлайн-режимом. | yes | Облако / свой сервер | MIT + AFFiNE EE License | active |
+| [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Шифрованное пространство знаний на локальных объектах и any-sync. | yes | P2P / узлы синхронизации | ASAL-1.0 | active |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Рабочее пространство с офлайн-режимом и слоем совместных данных на Yrs. | yes | AppFlowy Cloud / свой сервер | AGPL-3.0 | active |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | Доска для набросков с автосохранением в браузере и офлайн-PWA. | unknown | Опциональная совместная работа | MIT | active |
+| [Joplin (clients)](https://github.com/laurent22/joplin) | Офлайн-заметки и задачи, несколько способов синхронизации и E2EE. | unknown | Сервер / облачное хранилище | AGPL-3.0-or-later | active |
+| [Logseq (DB version)](https://github.com/logseq/logseq) | Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны. | unknown | RTC (alpha) | AGPL-3.0 | beta |
+| [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией. | unknown | Опциональная Sync / файлы | Proprietary | active |
+| [SiYuan](https://github.com/siyuan-note/siyuan) | Локальная база знаний с блочными ссылками и снимками данных. | unknown | Опциональная облачная синхронизация | AGPL-3.0 | active |
+| [Trilium Notes](https://github.com/TriliumNext/Trilium) | Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации. | unknown | Свой сервер синхронизации | AGPL-3.0 | active |
 
 ## Участие
 

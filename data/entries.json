@@ -29,6 +29,11 @@
       "id": "storage-persistence",
       "en": "Storage & persistence",
       "ru": "Хранение и сохранность данных"
+    },
+    {
+      "id": "applications",
+      "en": "Applications",
+      "ru": "Приложения"
     }
   ],
   "entries": [
@@ -1356,6 +1361,256 @@
         "pushed_at": "2026-09-12T05:44:43+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "actual-budget",
+      "name": "Actual Budget",
+      "category": "applications",
+      "url": "https://github.com/actualbudget/actual",
+      "repo": "actualbudget/actual",
+      "description": {
+        "en": "Personal budgeting with a local copy of the budget and optional server sync.",
+        "ru": "Личный бюджет с локальной копией данных и синхронизацией через сервер."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Self-hosted server; optional E2EE",
+        "ru": "Свой сервер; опциональное E2EE"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://actualbudget.org/docs/contributing/project-details/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T09:39:08+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "affine",
+      "name": "AFFiNE",
+      "category": "applications",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "repo": "toeverything/AFFiNE",
+      "description": {
+        "en": "Offline-capable workspace for documents, databases and whiteboards.",
+        "ru": "Рабочее пространство для документов, баз и досок с офлайн-режимом."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Optional cloud / self-hosted",
+        "ru": "Облако / свой сервер"
+      },
+      "license": "MIT + AFFiNE EE License",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/toeverything/AFFiNE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T10:22:31+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "anytype",
+      "name": "Anytype (desktop)",
+      "category": "applications",
+      "url": "https://github.com/anyproto/anytype-ts",
+      "repo": "anyproto/anytype-ts",
+      "description": {
+        "en": "Encrypted knowledge workspace built on local objects and any-sync.",
+        "ru": "Шифрованное пространство знаний на локальных объектах и any-sync."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / sync nodes",
+        "ru": "P2P / узлы синхронизации"
+      },
+      "license": "ASAL-1.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/anyproto/anytype-ts",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T09:47:34+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "appflowy",
+      "name": "AppFlowy",
+      "category": "applications",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "repo": "AppFlowy-IO/AppFlowy",
+      "description": {
+        "en": "Offline-capable desktop workspace with a Yrs-based collaborative data layer.",
+        "ru": "Рабочее пространство с офлайн-режимом и слоем совместных данных на Yrs."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "AppFlowy Cloud / self-hosted",
+        "ru": "AppFlowy Cloud / свой сервер"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/AppFlowy-IO/AppFlowy-Collab",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-15T11:08:51+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "applications",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "repo": "excalidraw/excalidraw",
+      "description": {
+        "en": "Sketching whiteboard with browser autosave and an offline PWA.",
+        "ru": "Доска для набросков с автосохранением в браузере и офлайн-PWA."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional live collaboration",
+        "ru": "Опциональная совместная работа"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/excalidraw/excalidraw",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T09:59:57+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin (clients)",
+      "category": "applications",
+      "url": "https://github.com/laurent22/joplin",
+      "repo": "laurent22/joplin",
+      "description": {
+        "en": "Offline-first notes and tasks; supports several sync targets and E2EE.",
+        "ru": "Офлайн-заметки и задачи, несколько способов синхронизации и E2EE."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional server / cloud storage",
+        "ru": "Сервер / облачное хранилище"
+      },
+      "license": "AGPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/laurent22/joplin",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T08:39:49+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq (DB version)",
+      "category": "applications",
+      "url": "https://github.com/logseq/logseq",
+      "repo": "logseq/logseq",
+      "description": {
+        "en": "Outliner and knowledge graph; database version and new RTC sync are experimental.",
+        "ru": "Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "RTC (alpha)",
+        "ru": "RTC (alpha)"
+      },
+      "license": "AGPL-3.0",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/logseq/logseq",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T10:25:47+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "applications",
+      "url": "https://github.com/obsidianmd/obsidian-releases",
+      "repo": "obsidianmd/obsidian-releases",
+      "description": {
+        "en": "Local Markdown vaults, with optional built-in or external file sync.",
+        "ru": "Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional Sync / file sync",
+        "ru": "Опциональная Sync / файлы"
+      },
+      "license": "Proprietary",
+      "stage": "active",
+      "status": "active",
+      "source": "https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T10:21:56+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "siyuan",
+      "name": "SiYuan",
+      "category": "applications",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "repo": "siyuan-note/siyuan",
+      "description": {
+        "en": "Local personal knowledge base with block references and snapshots.",
+        "ru": "Локальная база знаний с блочными ссылками и снимками данных."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional cloud sync",
+        "ru": "Опциональная облачная синхронизация"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/siyuan-note/siyuan",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T09:46:06+00:00"
+      },
+      "link_state": "unchecked"
+    },
+    {
+      "id": "trilium",
+      "name": "Trilium Notes",
+      "category": "applications",
+      "url": "https://github.com/TriliumNext/Trilium",
+      "repo": "TriliumNext/Trilium",
+      "description": {
+        "en": "Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync.",
+        "ru": "Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Self-hosted sync server",
+        "ru": "Свой сервер синхронизации"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/TriliumNext/Trilium",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T06:26:55+00:00"
+      },
+      "link_state": "unchecked"
     }
   ]
 }
