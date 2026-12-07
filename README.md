@@ -160,7 +160,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) | Browser DevTools panel for browsing, exporting and editing OPFS files. | n/a | Local inspection | MIT | active |
 | [SQLite Viewer](https://github.com/inloop/sqlite-viewer) | Browser-based viewer for SQLite database files. | n/a | Local inspection | Apache-2.0 | stale |
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI and Python library for inspecting, importing and transforming SQLite data. | n/a | Local inspection | Apache-2.0 | active |
-| [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Inspect Yjs document contents and presence from the Y-Sweet project. | n/a | Y-Sweet diagnostics | MIT | active |
+| [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Inspect Yjs document contents and presence from the Y-Sweet project. | n/a | Y-Sweet diagnostics | MIT | stale |
 | [Yjs Inspector](https://github.com/yjs/yjs-inspector) | Load a document, examine Yjs internals and export a snapshot. | n/a | Document inspection | MIT | active |
 
 ## Contributing

@@ -160,7 +160,7 @@
 | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) | Панель DevTools для просмотра, экспорта и редактирования файлов OPFS. | n/a | Локальный просмотр | MIT | active |
 | [SQLite Viewer](https://github.com/inloop/sqlite-viewer) | Просмотр файлов SQLite в браузере. | n/a | Локальный просмотр | Apache-2.0 | stale |
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite. | n/a | Локальный просмотр | Apache-2.0 | active |
-| [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Просмотр содержимого Yjs-документов и состояния присутствия в Y-Sweet. | n/a | Диагностика Y-Sweet | MIT | active |
+| [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Просмотр содержимого Yjs-документов и состояния присутствия в Y-Sweet. | n/a | Диагностика Y-Sweet | MIT | stale |
 | [Yjs Inspector](https://github.com/yjs/yjs-inspector) | Загрузка документа, изучение внутреннего состояния Yjs и экспорт снимка. | n/a | Просмотр документа | MIT | active |
 
 ## Участие
