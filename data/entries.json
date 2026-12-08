@@ -1568,6 +1568,26 @@
       "link_state": "ok"
     },
     {
+      "id": "orkas",
+      "name": "Orkas",
+      "category": "applications",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "repo": "Orkas-AI/Orkas",
+      "description": {
+        "en": "Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default.",
+        "ru": "Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional cloud sync",
+        "ru": "Опциональная облачная синхронизация"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://orkas.ai/security/"
+    },
+    {
       "id": "siyuan",
       "name": "SiYuan",
       "category": "applications",

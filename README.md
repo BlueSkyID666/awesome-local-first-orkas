@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**71 entries · 8 categories.**
+**72 entries · 8 categories.**
 
 ## Contents
 
@@ -20,7 +20,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (9)
 - [P2P & networking](#p2p-networking) (9)
 - [Storage & persistence](#storage-persistence) (11)
-- [Applications](#applications) (10)
+- [Applications](#applications) (11)
 - [Developer tools](#developer-tools) (8)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
@@ -145,6 +145,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Joplin (clients)](https://github.com/laurent22/joplin) | Offline-first notes and tasks; supports several sync targets and E2EE. | unknown | Optional server / cloud storage | AGPL-3.0-or-later | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Outliner and knowledge graph; database version and new RTC sync are experimental. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default. | unknown | Optional cloud sync | MIT | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Local personal knowledge base with block references and snapshots. | unknown | Optional cloud sync | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync. | unknown | Self-hosted sync server | AGPL-3.0 | active |
 
